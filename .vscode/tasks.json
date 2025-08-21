@@ -1,0 +1,51 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Proyecto",
+            "type": "shell",
+            "command": "C:/msys64/mingw64/bin/g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-I${workspaceFolder}",
+                "-IC:/Users/ilboc/Downloads/sdl3/SDL3-devel-3.2.20-mingw/SDL3-3.2.20/x86_64-w64-mingw32/include/SDL3",
+                "-IC:/Users/ilboc/Downloads/sdl3/SDL3_ttf-3.1.0/x86_64-w64-mingw32/include/SDL3_ttf",
+                    "apu.cpp",
+                    "cartridge.cpp",
+                    "cpu.cpp",
+                    "debug_renderer.cpp",
+                    "ext_Instructions.cpp",
+                    "gb.cpp",
+                    "instructions.cpp",
+                    "interrupt.cpp",
+                    "joypad.cpp",
+                    "main.cpp",
+                    "mbc.cpp",
+                    "mmu.cpp",
+                    "ppu.cpp",
+                    "registers.cpp",
+                    "renderer.cpp",
+                    "timer.cpp",
+                "-LC:/Users/ilboc/Downloads/sdl3/SDL3-devel-3.2.20-mingw/SDL3-3.2.20/x86_64-w64-mingw32/lib",
+                "-LC:/Users/ilboc/Downloads/sdl3/SDL3_ttf-3.1.0/x86_64-w64-mingw32/lib",
+                "-lSDL3",
+                "-lSDL3_ttf",
+                    "-o",
+                    "${workspaceFolder}\\main.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+				"showOutput": "always"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Compila todo el proyecto con SDL3 y SDL3_ttf."
+        }
+    ]
+}
